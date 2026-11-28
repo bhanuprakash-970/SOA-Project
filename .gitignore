@@ -1,0 +1,25 @@
+# STS workspace
+.metadata/
+
+# Maven build files
+target/
+*/target/
+*.class
+
+# IDE files
+.settings/
+.project
+.classpath
+
+# Environment and secrets
+.env
+.env.*
+application-local.properties
+secrets.properties
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
